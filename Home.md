@@ -16,7 +16,7 @@ Allows for new Shadows Of Doubt content to be created by loading JSON files at r
 * Arrays can be added to by right clicking the array label (For example, 'victimTraitModifiers')
 * Arrays can have elements removed by right clicking the element index you wish to remove
 * New files (InteractablePresets etc) can be created by right clicking the 'fileOrder' array in the murdermanifest
-* Some fields have hover text describing what they do in game, these fields are underlined
+* Some fields have hover text describing what they do in game, these fields are underlined ([Descriptions can also be found here](../ScriptableObject-field-descriptions))
 
 ## Uploading new cases to the Thunderstore for distribution
 
