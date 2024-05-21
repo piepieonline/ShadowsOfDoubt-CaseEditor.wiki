@@ -1,6 +1,6 @@
 # ShadowsOfDoubt Case Editor
 
-Allows for new Shadows Of Doubt content to be created by loading JSON files at runtime.
+Allows for new Shadows Of Doubt content to be created by loading JSON files at runtime. The tool can be found [on my website (Chrome only)](https://www.piepieonline.com/ShadowsOfDoubt-CaseEditor/).
 
 ## Creating a new case from scratch
 
